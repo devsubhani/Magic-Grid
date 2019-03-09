@@ -6,7 +6,8 @@
   "module": "dist/magic-grid.esm.js",
   "browser": "dist/magic-grid.min.js",
   "scripts": {
-    "build": "rollup -c rollup.config.js"
+    "dev": "node init && rollup -c rollup.config.js -w",
+    "build": "node init && rollup -c rollup.config.js"
   },
   "repository": {
     "type": "git",
